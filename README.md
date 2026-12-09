@@ -455,4 +455,4 @@ The analysis uses a supplied educational dataset and is not affiliated with or c
 
 Business Analytics | Data Analytics | Operations & Supply Chain Management
 
-[LinkedIn](https://www.linkedin.com/in/vishnu-narayanan-girishbabu-755905194/) | [GitHub](https://github.com/vng96)
+[LinkedIn](https://www.linkedin.com/in/vishnu-narayanan-girishbabu-755905194/) | [GitHub](https://github.com/vishnungirish)
